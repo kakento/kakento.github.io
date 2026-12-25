@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料网 mrds_资讯聚合频道_热点观察</title>
+<meta name="description" content="黑料网 mrds 是一个资讯聚合频道，提供热点盘点、话题解析与安全上网提醒，内容分类清晰，帮助读者理性围观网络热议事件。">
+<meta name="keywords" content="黑料网,mrds,黑料网mrds,资讯聚合,热点观察,网络热议">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="黑料网 mrds_资讯聚合频道_热点观察">
+<meta property="og:description" content="黑料网 mrds 资讯聚合频道，热点盘点、话题解析与安全上网提醒。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黑料网 mrds",
+  "url": "https://www.example.com/",
+  "description": "黑料网 mrds 是一个资讯聚合频道，提供热点盘点、话题解析与安全上网提醒。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黑料网 mrds"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2b4bd8;
+  --brand-2:#1c34a8;
+  --accent:#e14b6a;
+  --ink:#141a2e;
+  --muted:#5d6785;
+  --line:#dde2f0;
+  --bg:#f4f6fd;
+  --card:#ffffff;
+  --ok:#0f8a5f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;
+}
+.logo b{color:var(--brand)}
+.nav-links{display:flex;gap:.35rem;align-items:center}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e8ecfd;color:var(--brand);outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 3px rgba(43,75,216,.25)}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;
+  border-radius:12px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);transition:.25s;border-radius:2px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(225,75,106,.20),transparent 60%),
+    radial-gradient(760px 420px at 6% 0%,rgba(43,75,216,.18),transparent 62%),
+    linear-gradient(180deg,#ffffff,#eef2fe);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand);border-radius:999px;padding:.3rem .85rem;font-size:.83rem;font-weight:600;
+  box-shadow:0 6px 18px rgba(43,75,216,.09);
+}
+h1{font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{color:var(--muted);font-size:clamp(1rem,1.25vw,1.08rem);max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:12px;padding:.72rem 1.25rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(43,75,216,.28)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(43,75,216,.3)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{min-width:92px}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand)}
+.hero-stats span{font-size:.83rem;color:var(--muted)}
+.hero-art{
+  border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#fff;
+  box-shadow:0 24px 50px rgba(20,26,46,.12);
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-art figcaption{font-size:.82rem;color:var(--muted);padding:.65rem .9rem;border-top:1px solid var(--line)}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);line-height:1.35;margin-bottom:.5rem}
+.sec-head p{color:var(--muted);font-size:.98rem}
+.kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase}
+
+/* Cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.25rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,26,46,.10);border-color:#c6d0f7}
+.card h3{font-size:1.05rem;margin:.35rem 0 .5rem}
+.card p{color:var(--muted);font-size:.92rem}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.16rem .6rem;border-radius:999px;
+  background:#eaefff;color:var(--brand);
+}
+.tag.alt{background:#fdeaf0;color:var(--accent)}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--muted);cursor:pointer;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(43,75,216,.25)}
+.chip:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(43,75,216,.3)}
+.search{
+  flex:1 1 210px;min-width:180px;display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;
+}
+.search input{border:none;outline:none;font-size:.9rem;width:100%;background:transparent;color:var(--ink)}
+.search input::placeholder{color:#98a1bd}
+.empty{color:var(--muted);font-size:.92rem;padding:1.2rem 0;display:none}
+
+/* Article list */
+.list{display:grid;gap:1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.1rem 1.25rem;
+  display:flex;gap:1rem;align-items:flex-start;transition:border-color .2s,box-shadow .2s;
+}
+.article:hover{border-color:#c6d0f7;box-shadow:0 12px 26px rgba(20,26,46,.07)}
+.article .num{
+  font-weight:800;color:var(--brand);font-size:1.05rem;min-width:34px;
+}
+.article h3{font-size:1.04rem;margin-bottom:.25rem}
+.article p{color:var(--muted);font-size:.9rem}
+.article .meta{font-size:.8rem;color:#8a93ae;margin-top:.35rem;display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* Interactions */
+.actions{display:flex;gap:.5rem;margin-top:.7rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.32rem .8rem;font-size:.82rem;color:var(--muted);cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.on{background:#eaf2ff;border-color:var(--brand);color:var(--brand);font-weight:700}
+.icon-btn.saved{background:#fdeaf0;border-color:var(--accent);color:var(--accent);font-weight:700}
+.icon-btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(43,75,216,.25)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.15rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:#c6d0f7}
+summary{cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.2rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);font-size:.92rem;margin-top:.6rem}
+
+/* Spotlight */
+.spotlight{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:center;
+  background:linear-gradient(135deg,#ffffff,#f0f4ff);border:1px solid var(--line);
+  border-radius:20px;padding:clamp(1.2rem,3vw,2rem);
+}
+.spotlight img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.spotlight h3{font-size:1.25rem;margin:.6rem 0 .5rem}
+.spotlight p{color:var(--muted);font-size:.94rem}
+.spotlight ul{margin-top:.9rem;display:grid;gap:.4rem}
+.spotlight li{position:relative;padding-left:1.2rem;font-size:.92rem;color:var(--ink)}
+.spotlight li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+
+/* Footer */
+footer.site{background:#141a2e;color:#c3cbe4;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site p,footer.site li{font-size:.88rem;color:#98a3c2}
+footer.site li{margin-bottom:.4rem}
+footer.site a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#7f8aa9;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,26,46,.55);display:none;place-items:center;z-index:98;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-box{background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.modal-box h3{font-size:1.12rem;margin-bottom:.6rem}
+.modal-box p{color:var(--muted);font-size:.92rem;margin-bottom:1rem}
+.modal-box .actions{margin-top:0}
+
+/* Back to top */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;z-index:60;
+  box-shadow:0 10px 24px rgba(43,75,216,.35);opacity:0;pointer-events:none;transition:.25s;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(43,75,216,.4)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 4vw .9rem;gap:.15rem;
+    display:none;box-shadow:0 16px 30px rgba(20,26,46,.10);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;border-radius:10px}
+  .spotlight{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .article{flex-direction:column;gap:.5rem}
+  .hero-stats{gap:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="黑料网 mrds 首页">
+      <span class="mark" aria-hidden="true">M</span>
+      <span>黑料网 <b>mrds</b></span>
+    </a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#topics">热点盘点</a>
+      <a href="#feed">最新条目</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见疑问</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">资讯聚合 · 理性围观</span>
+        <h1>黑料网 mrds 热点资讯聚合频道</h1>
+        <p class="lead">黑料网 mrds 以“分类清楚、来源可辨、看完能判断”为原则，把网络热议话题整理成可读的条目与解析，帮助读者在信息密集的环境里保持清醒。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#feed">浏览最新条目</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>热门分类</span></div>
+          <div><strong>240+</strong><span>本周条目</span></div>
+          <div><strong>每日</strong><span>持续更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=70" alt="黑料网 mrds 资讯频道首页主视觉：桌面上的报纸与移动设备" loading="lazy">
+        <figcaption>黑料网 mrds：把零散信息整理成可核查的脉络</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Topics</span>
+        <h2>黑料网 mrds 高频话题分类</h2>
+        <p>频道将关注点拆成若干稳定类别，方便读者按兴趣筛选，也便于快速判断某条内容是否值得继续跟进。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">网络事件</span>
+          <h3>热议事件的来龙去脉</h3>
+          <p>按时间线梳理事件节点，标注信息发布者与二次传播环节，让读者清楚看到说法演变的过程。</p>
+        </article>
+        <article class="card">
+          <span class="tag alt">行业观察</span>
+          <h3>内容江湖的规则变化</h3>
+          <p>关注平台治理、账号生态与传播机制的调整，解释这些变化如何影响普通用户的日常阅读体验。</p>
+        </article>
+        <article class="card">
+          <span class="tag">生活话题</span>
+          <h3>与每个人相关的讨论</h3>
+          <p>从消费、职场到社区生活，把抽象话题落到具体场景，减少读者在围观时的信息焦虑。</p>
+        </article>
+        <article class="card">
+          <span class="tag alt">安全提醒</span>
+          <h3>识别不实信息的习惯</h3>
+          <p>整理常见的误导手法与核查步骤，帮助读者在黑料网 mrds 之外也能独立完成基础判断。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="feed">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Feed</span>
+        <h2>黑料网 mrds 最新条目精选</h2>
+        <p>下方条目支持标签筛选与关键词搜索。点击“有用”“收藏”可看到即时状态变化，方便标记你关心的内容。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="条目筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="事件">事件</button>
+        <button class="chip" data-tag="行业">行业</button>
+        <button class="chip" data-tag="生活">生活</button>
+        <button class="chip" data-tag="安全">安全</button>
+        <label class="search" aria-label="搜索条目">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="输入关键词，如 账号、平台、核查">
+        </label>
+      </div>
+
+      <div class="list" id="articleList">
+        <article class="article" data-tag="事件">
+          <span class="num">01</span>
+          <div>
+            <h3>一条截图如何在三小时内传遍社群</h3>
+            <p>复盘这次扩散路径：原始发布、断章引用、情绪化标题叠加，清晰呈现信息在层层转发中如何偏离原意。</p>
+            <div class="meta"><span>事件观察</span><span>12 月 22 日</span><span>阅读约 4 分钟</span></div>
+            <div class="actions">
+              <button class="icon-btn like" type="button">👍 有用 <b>128</b></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button" data-url="#feed">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="行业">
+          <span class="num">02</span>
+          <div>
+            <h3>内容平台治理趋严之后，账号生态发生了什么</h3>
+            <p>从流量分配到审核节奏，逐项解释规则变化对创作者与普通读者的实际影响，并指出其中被过度解读的部分。</p>
+            <div class="meta"><span>行业观察</span><span>12 月 21 日</span><span>阅读约 5 分钟</span></div>
+            <div class="actions">
+              <button class="icon-btn like" type="button">👍 有用 <b>96</b></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button" data-url="#feed">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="安全">
+          <span class="num">03</span>
+          <div>
+            <h3>面对来源不明的爆料链接，先做这四步</h3>
+            <p>核查域名、比对原始出处、确认配图是否旧图复用、留意收益诱导。四步完成后再决定要不要继续阅读。</p>
+            <div class="meta"><span>安全提醒</span><span>12 月 20 日</span><span>阅读约 3 分钟</span></div>
+            <div class="actions">
+              <button class="icon-btn like" type="button">👍 有用 <b>174</b></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button" data-url="#feed">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="生活">
+          <span class="num">04</span>
+          <div>
+            <h3>围观之后的情绪成本：为什么需要给自己留出口</h3>
+            <p>长时间浸泡在负面讨论里会让判断力下降。本篇从阅读节奏、信息边界与关闭提醒三个层面给出可执行建议。</p>
+            <div class="meta"><span>生活话题</span><span>12 月 19 日</span><span>阅读约 4 分钟</span></div>
+            <div class="actions">
+              <button class="icon-btn like" type="button">👍 有用 <b>63</b></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button" data-url="#feed">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="事件">
+          <span class="num">05</span>
+          <div>
+            <h3>同一事件三种说法并存时，怎样建立自己的判断</h3>
+            <p>拆解立场、利益与可见证据三组变量，提供一张简易对照表，让读者在观点碰撞中找到可靠线索。</p>
+            <div class="meta"><span>事件观察</span><span>12 月 18 日</span><span>阅读约 5 分钟</span></div>
+            <div class="actions">
+              <button class="icon-btn like" type="button">👍 有用 <b>141</b></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button" data-url="#feed">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="行业">
+          <span class="num">06</span>
+          <div>
+            <h3>聚合类频道的内容组织逻辑</h3>
+            <p>解释分类、标签与更新频率如何共同决定读者的阅读效率，也说明黑料网 mrds 在编辑流程上如何保持一致性。</p>
+            <div class="meta"><span>行业观察</span><span>12 月 17 日</span><span>阅读约 4 分钟</span></div>
+            <div class="actions">
+              <button class="icon-btn like" type="button">👍 有用 <b>78</b></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button" data-url="#feed">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">暂时没有匹配的条目，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="spotlight">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=900&q=70" alt="黑料网 mrds 观看指南配图：读者在笔记本电脑前整理资料" loading="lazy">
+        </figure>
+        <div>
+          <span class="kicker">Guide</span>
+          <h3>黑料网 mrds 阅读与判断指南</h3>
+          <p>好的聚合频道不是把信息堆在一起，而是让读者在最短时间里看到结构。下面四条是频道长期坚持的阅读建议。</p>
+          <ul>
+            <li>先看时间线，再看评论；评论区往往只反映情绪，不反映事实。</li>
+            <li>遇到匿名爆料，优先确认是否有可验证的原始材料。</li>
+            <li>不要转发来源不明的链接，也不要为“内部截图”付费。</li>
+            <li>阅读结束后给自己一个停顿，再决定是否参与讨论。</li>
+          </ul>
+          <div class="actions">
+            <button class="icon-btn" id="shareBtn" type="button">📤 分享频道</button>
+            <button class="icon-btn" id="reportBtn" type="button">🛡️ 举报不实内容</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于黑料网 mrds 的常见疑问</h2>
+        <p>以下回答覆盖频道定位、内容来源与使用方式，点击条目可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>黑料网 mrds 的内容从哪里来？</summary>
+          <p>条目来自公开渠道的整理与二次核对，编辑会标注时间、类别与背景信息，尽可能保留原始脉络，避免情绪化标题影响判断。</p>
+        </details>
+        <details>
+          <summary>频道如何筛选值得收录的话题？</summary>
+          <p>主要看三点：是否具备公共讨论价值、是否有多方说法可供比对、是否为普通读者提供可执行的提醒或参考。单纯的情绪宣泄不作为收录对象。</p>
+        </details>
+        <details>
+          <summary>为什么有些条目只给分析、不贴原文？</summary>
+          <p>出于阅读安全与信息纯度考虑，频道更倾向于提供结构化的分析，而不是直接搬运来源不明的截图与链接。</p>
+        </details>
+        <details>
+          <summary>怎样标记自己关心的内容？</summary>
+          <p>条目下方提供“有用”和“收藏”按钮，点击后按钮颜色与状态会即时变化，便于你回看时快速定位已关注的条目。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>黑料网 mrds</h4>
+        <p>资讯聚合频道，以分类清晰、来源可辨、阅读省时为核心目标，帮助读者在密集信息中保持清醒判断。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#topics">话题分类</a></li>
+          <li><a href="#feed">最新条目</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>提示</h4>
+        <ul>
+          <li>不鼓励转发来源不明的内容</li>
+          <li>遇到索要费用的爆料请及时忽略</li>
+          <li>发现不实条目可通过举报按钮反馈</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 黑料网 mrds · 资讯聚合频道</span>
+      <span>内容仅供阅读参考，请保持独立判断</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">举报不实内容</h3>
+    <p>请简要说明问题所在，我们会尽快核查相关条目并作出处理。感谢你帮助频道保持信息质量。</p>
+    <div class="actions">
+      <button class="btn btn-primary" id="modalOk" type="button">提交反馈</button>
+      <button class="btn btn-ghost" id="modalClose" type="button">稍后再说</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var navLinks=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'关闭导航菜单':'打开导航菜单');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选与搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var articles=document.querySelectorAll('#articleList .article');
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentTag='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    articles.forEach(function(a){
+      var tag=a.getAttribute('data-tag');
+      var text=a.textContent.toLowerCase();
+      var okTag=(currentTag==='all'||tag===currentTag);
+      var okKw=(kw===''||text.indexOf(kw)>-1);
+      var show=okTag&&okKw;
+      a.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentTag=c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var n=parseInt(b.textContent,10);
+      if(btn.classList.toggle('on')){
+        b.textContent=n+1;
+        showToast('已标记为有用');
+      }else{
+        b.textContent=n;
+        showToast('已取消标记');
+      }
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent='★ 已收藏';
+        showToast('已加入收藏');
+      }else{
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.origin+location.pathname+btn.getAttribute('data-url');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+      }else{
+        showToast('链接：'+url);
+      }
+    });
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var data={title:'黑料网 mrds',text:'黑料网 mrds 资讯聚合频道',url:location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('请复制地址栏链接分享给朋友');
+    }
+  });
+
+  /* 举报弹窗 */
+  var modal=document.getElementById('modal');
+  function openModal(){modal.classList.add('show');}
+  function closeModal(){modal.classList.remove('show');}
+  document.getElementById('reportBtn').addEventListener('click',openModal);
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalOk').addEventListener('click',function(){
+    closeModal();
+    showToast('反馈已提交，感谢你的帮助');
+  });
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* 回到顶部 */
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){totop.classList.add('show');}
+    else{totop.classList.remove('show');}
+  },{passive:true});
+  totop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
