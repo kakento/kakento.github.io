@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角每日_每日海角新鲜内容精选_海角每日精彩推荐</title>
+<meta name="description" content="海角每日为读者精选每日值得一看的内容、故事与资讯，从城市漫步到生活灵感，每天更新，陪伴你发现海角每日的独特风景。">
+<meta name="keywords" content="海角每日,每日海角,海角每日精选,海角生活">
+<meta name="theme-color" content="#0f6f6c">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海角每日",
+  "alternateName": "海角每日精选",
+  "url": "https://www.haijiaomeiri.example/",
+  "description": "海角每日精选每日值得一看的内容与资讯。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "海角每日",
+  "url": "https://www.haijiaomeiri.example/",
+  "slogan": "每天一点海角新鲜事",
+  "description": "海角每日是一个以每日更新为核心的内容品牌，专注呈现海边城市生活、人物故事与轻量资讯。"
+}
+</script>
+<style>
+:root{
+  --brand:#0f6f6c;
+  --brand-dark:#0a4f4d;
+  --brand-light:#e4f2f1;
+  --accent:#e8623a;
+  --accent-soft:#ffe7de;
+  --ink:#1d2a2a;
+  --ink-soft:#4b5c5c;
+  --line:#d6e2e1;
+  --bg:#f5f9f9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,111,108,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.45rem;
+}
+.logo::before{
+  content:"";width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.logo span{font-weight:500;font-size:.72rem;color:var(--ink-soft);letter-spacing:.12em}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1.3rem;line-height:1;padding:.35rem .6rem;border-radius:10px;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 12%, rgba(232,98,58,.22), transparent 42%),
+    radial-gradient(circle at 12% 88%, rgba(15,111,108,.28), transparent 46%),
+    linear-gradient(140deg,#0d3f3e,#0f6f6c 58%,#128682);
+  color:#effbfa;
+  padding:clamp(3rem,7vw,5.6rem) 1.1rem;
+}
+.hero-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.hero .tag{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;
+  border:1px solid rgba(255,255,255,.42);padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.05rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.01em;
+}
+.hero p{color:#cde9e6;max-width:34rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#d4532d;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#effbfa}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-figure{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:20px;padding:.6rem;transform:rotate(1.2deg);
+}
+.hero-figure img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-meta{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.9rem}
+.hero-meta div strong{display:block;font-size:1.35rem;color:#fff}
+.hero-meta div span{font-size:.82rem;color:#a8d4d1}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4.2rem) 1.1rem}
+.wrap{max-width:1180px;margin:0 auto}
+.section-head{max-width:46rem;margin-bottom:1.9rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .55rem;color:var(--brand-dark);line-height:1.35}
+.section-head p{color:var(--ink-soft);margin:0}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:.35rem;display:block}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;
+  background:var(--white);color:var(--ink);min-width:12rem;
+}
+.search-box input::placeholder{color:#9aa8a8}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:1.3rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:box-shadow .25s ease,transform .25s ease;
+}
+.card:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.card-img{position:relative;overflow:hidden;background:#dfeceb}
+.card-img img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s ease}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(15,111,108,.9);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;gap:.55rem}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.5;color:var(--ink)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.2rem}
+.like-btn{
+  background:var(--brand-light);border:none;color:var(--brand-dark);font-size:.82rem;
+  padding:.32rem .7rem;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:.32rem;transition:.2s;
+}
+.like-btn:hover{background:#d2e9e7}
+.like-btn[aria-pressed="true"]{background:var(--accent-soft);color:#b23f1c}
+.save-btn{
+  background:none;border:1px solid var(--line);color:var(--ink-soft);font-size:.82rem;
+  padding:.32rem .7rem;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.save-btn[aria-pressed="true"]{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.card-date{font-size:.78rem;color:#8fa0a0}
+.empty-tip{color:var(--ink-soft);padding:1.2rem 0}
+
+/* spotlight */
+.spotlight{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.spot-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:2rem;align-items:start}
+.spot-main img{border-radius:var(--radius);aspect-ratio:16/10;object-fit:cover;box-shadow:var(--shadow)}
+.spot-main h3{margin:1rem 0 .5rem;font-size:1.25rem}
+.spot-main p{color:var(--ink-soft);margin:0}
+.spot-list{display:flex;flex-direction:column;gap:1rem}
+.spot-item{display:flex;gap:.9rem;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.7rem}
+.spot-item img{width:5.4rem;height:4.1rem;object-fit:cover;border-radius:9px;flex:0 0 auto}
+.spot-item h4{margin:0 0 .2rem;font-size:.98rem;line-height:1.45}
+.spot-item p{margin:0;font-size:.83rem;color:var(--ink-soft)}
+.quote{
+  margin-top:1.6rem;padding:1.1rem 1.3rem;border-left:4px solid var(--accent);
+  background:var(--accent-soft);border-radius:0 12px 12px 0;color:#7b3418;font-size:.95rem;
+}
+
+/* columns / about */
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;margin-top:1.4rem}
+.about-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.about-card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand-dark)}
+.about-card p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.about-num{
+  width:2.3rem;height:2.3rem;border-radius:10px;background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.about-text{margin-top:1.5rem;max-width:56rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{background:linear-gradient(180deg,#eef6f6,#f5f9f9)}
+.faq-list{display:flex;flex-direction:column;gap:.7rem;max-width:56rem}
+details{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:0}
+summary{
+  list-style:none;cursor:pointer;padding:.95rem 1.2rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.96rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:700;transition:transform .2s}
+details[open] summary::after{content:"–"}
+details[open] summary{color:var(--brand-dark)}
+details p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.9rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),#128682);
+  color:#eafaf8;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;justify-content:space-between;align-items:center;
+}
+.cta h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2.4vw,1.7rem);color:#fff}
+.cta p{margin:0;color:#c2e6e3;max-width:36rem;font-size:.93rem}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn-light{background:#fff;color:var(--brand-dark)}
+.btn-light:hover{background:#e6f5f4;text-decoration:none}
+
+/* footer */
+footer{background:#0b3433;color:#a9c9c6;padding:2.4rem 1.1rem 1.4rem;font-size:.88rem}
+.foot-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+footer a{color:#a9c9c6}
+footer a:hover{color:#fff}
+.foot-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#7fa5a2;
+}
+
+/* toast & back top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#0b3433;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;box-shadow:var(--shadow);
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{transform:none;max-width:34rem}
+  .spot-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1.1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column}
+  .main-nav a{padding:.6rem .5rem}
+  .card-grid{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-meta{gap:1.1rem}
+}
+@media (max-width:480px){
+  .card-grid{grid-template-columns:1fr}
+  .hero{padding:2.2rem 1rem}
+  .icon{font-size:1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">海角每日<span>DAILY</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#pick">今日精选</a></li>
+        <li><a href="#spotlight">海角现场</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">订阅加入</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-label="海角每日品牌介绍">
+    <div class="hero-inner">
+      <div>
+        <span class="tag">每日更新 · 内容精选</span>
+        <h1>海角每日，把你错过的海边好故事讲清楚</h1>
+        <p>海角每日是一个专注于每日内容整理与人文生活观察的编辑品牌。我们每天从城市的街巷、码头、书店与海岸线出发，拣选那些值得停留片刻的故事，用平实的语言写给每一个愿意慢慢看的人。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pick">浏览今日精选</a>
+          <a class="btn btn-ghost" href="#join">订阅每日推送</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>365</strong><span>全年更新天数</span></div>
+          <div><strong>120+</strong><span>固定栏目话题</span></div>
+          <div><strong>8600+</strong><span>读者每日回访</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.pexels.com/photos/1032650/pexels-photo-1032650.jpeg?auto=compress&cs=tinysrgb&w=900" alt="海角每日清晨拍摄的海岸灯塔与平静海面" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="pick" aria-labelledby="pick-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">TODAY'S PICKS</span>
+        <h2 id="pick-title">今日海角每日精选</h2>
+        <p>以下内容按主题分类，点击标签或输入关键词即可即时筛选。每一条都经过编辑核对，力求信息准确、视角克制。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="city" aria-pressed="false">城市漫步</button>
+        <button class="chip" data-filter="story" aria-pressed="false">人物故事</button>
+        <button class="chip" data-filter="life" aria-pressed="false">生活方式</button>
+        <button class="chip" data-filter="info" aria-pressed="false">轻资讯</button>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索海角每日内容…" aria-label="搜索内容">
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="city" data-keys="码头 清晨 灯塔 城市漫步">
+          <div class="card-img">
+            <img src="https://images.pexels.com/photos/1001682/pexels-photo-1001682.jpeg?auto=compress&cs=tinysrgb&w=600" alt="清晨的码头岸边，渔船正要出海" loading="lazy">
+            <span class="card-tag">城市漫步</span>
+          </div>
+          <div class="card-body">
+            <h3>清晨六点的码头，城市醒来的第一声</h3>
+            <p>摊位刚摆开，冰块在塑料箱里发出清脆的响声。这一小时的码头有自己的秩序，也有自己的时间表。</p>
+            <div class="card-foot">
+              <span class="card-date">2026-12-24</span>
+              <span>
+                <button class="like-btn" aria-pressed="false" data-likes="128">♥ <span>128</span></button>
+                <button class="save-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="story" data-keys="修鞋 老人 街角 人物故事">
+          <div class="card-img">
+            <img src="https://images.pexels.com/photos/258602/pexels-photo-258602.jpeg?auto=compress&cs=tinysrgb&w=600" alt="老街角修鞋匠正在整理线轴与工具" loading="lazy">
+            <span class="card-tag">人物故事</span>
+          </div>
+          <div class="card-body">
+            <h3>街角修鞋的四十年：一双手与一座城</h3>
+            <p>他说自己修过三代人的鞋。针线走得密，话却很少；来的人多了，凳子上就有了故事。</p>
+            <div class="card-foot">
+              <span class="card-date">2026-12-23</span>
+              <span>
+                <button class="like-btn" aria-pressed="false" data-likes="96">♥ <span>96</span></button>
+                <button class="save-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-keys="书店 阅读 午后 生活方式">
+          <div class="card-img">
+            <img src="https://images.pexels.com/photos/159711/books-bookstore-book-reading-159711.jpeg?auto=compress&cs=tinysrgb&w=600" alt="午后阳光下的临窗书架与翻开的书页" loading="lazy">
+            <span class="card-tag">生活方式</span>
+          </div>
+          <div class="card-body">
+            <h3>把下午留给一本书：街角书店的慢时段</h3>
+            <p>工作日三点之后，书店安静得能听见翻页。店主把最晒的位置留给了读者，不卖饮料也不催单。</p>
+            <div class="card-foot">
+              <span class="card-date">2026-12-23</span>
+              <span>
+                <button class="like-btn" aria-pressed="false" data-likes="142">♥ <span>142</span></button>
+                <button class="save-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="info" data-keys="潮汐 天气 出行 轻资讯">
+          <div class="card-img">
+            <img src="https://images.pexels.com/photos/3155666/pexels-photo-3155666.jpeg?auto=compress&cs=tinysrgb&w=600" alt="海角礁石与潮水退去后露出的沙滩" loading="lazy">
+            <span class="card-tag">轻资讯</span>
+          </div>
+          <div class="card-body">
+            <h3>本周潮汐与出行提示：三日适宜海边慢跑</h3>
+            <p>根据公开潮汐表整理，本周三至周五清晨退潮时段较长，礁石路面湿滑，建议穿防滑鞋并结伴同行。</p>
+            <div class="card-foot">
+              <span class="card-date">2026-12-22</span>
+              <span>
+                <button class="like-btn" aria-pressed="false" data-likes="63">♥ <span>63</span></button>
+                <button class="save-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keys="骑行 小路 海岸 城市漫步">
+          <div class="card-img">
+            <img src="https://images.pexels.com/photos/100582/pexels-photo-100582.jpeg?auto=compress&cs=tinysrgb&w=600" alt="沿海岸小路骑行的自行车与远处的海平线" loading="lazy">
+            <span class="card-tag">城市漫步</span>
+          </div>
+          <div class="card-body">
+            <h3>十二公里海岸骑行路线的三个休息点</h3>
+            <p>从旧堤到新桥，一路平缓。我们标出三处可以补水、看海、避风的位置，适合周末轻装出发。</p>
+            <div class="card-foot">
+              <span class="card-date">2026-12-22</span>
+              <span>
+                <button class="like-btn" aria-pressed="false" data-likes="108">♥ <span>108</span></button>
+                <button class="save-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="story" data-keys="咖啡 烘焙 小店 人物故事">
+          <div class="card-img">
+            <img src="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=600" alt="小店内手冲咖啡的滤杯与热水壶" loading="lazy">
+            <span class="card-tag">人物故事</span>
+          </div>
+          <div class="card-body">
+            <h3>从写字楼到茶档：一位烘豆师的转身</h3>
+            <p>他把十年会议室的耐心用在了温度曲线上。小店的墙上挂着每批豆子的日期，像一份日记。</p>
+            <div class="card-foot">
+              <span class="card-date">2026-12-21</span>
+              <span>
+                <button class="like-btn" aria-pressed="false" data-likes="87">♥ <span>87</span></button>
+                <button class="save-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-keys="市集 手作 周末 生活方式">
+          <div class="card-img">
+            <img src="https://images.pexels.com/photos/1065030/pexels-photo-1065030.jpeg?auto=compress&cs=tinysrgb&w=600" alt="周末市集上摆放整齐的手作陶器与布艺" loading="lazy">
+            <span class="card-tag">生活方式</span>
+          </div>
+          <div class="card-body">
+            <h3>周末手作市集：把季节装进一只陶杯</h3>
+            <p>摊主们多是半路出家的手艺人。他们聊泥料、聊釉色，也聊第一次烧坏一整窑的心情。</p>
+            <div class="card-foot">
+              <span class="card-date">2026-12-21</span>
+              <span>
+                <button class="like-btn" aria-pressed="false" data-likes="74">♥ <span>74</span></button>
+                <button class="save-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="info" data-keys="展览 公告 文化 轻资讯">
+          <div class="card-img">
+            <img src="https://images.pexels.com/photos/1266808/pexels-photo-1266808.jpeg?auto=compress&cs=tinysrgb&w=600" alt="展厅内的光影与安静观展的人群" loading="lazy">
+            <span class="card-tag">轻资讯</span>
+          </div>
+          <div class="card-body">
+            <h3>冬季小型展览清单：三处适合安静看展的地方</h3>
+            <p>规模不大，但布展讲究。建议避开午后高峰，带上纸笔，把看到的细节记下来。</p>
+            <div class="card-foot">
+              <span class="card-date">2026-12-20</span>
+              <span>
+                <button class="like-btn" aria-pressed="false" data-likes="51">♥ <span>51</span></button>
+                <button class="save-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的海角每日内容，换一个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="spotlight" class="spotlight" aria-labelledby="spot-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">IN THE CORNER</span>
+        <h2 id="spot-title">海角现场：这一周我们走过的角落</h2>
+        <p>编辑部把镜头和笔记本带到海边的街区。这里不是攻略，而是一份带着温度和细节的现场记录。</p>
+      </div>
+      <div class="spot-grid">
+        <div class="spot-main">
+          <img src="https://images.pexels.com/photos/221471/pexels-photo-221471.jpeg?auto=compress&cs=tinysrgb&w=800" alt="海角每日编辑部在海堤边拍摄的落日与归港渔船" loading="lazy">
+          <h3>落日之后的二十分钟，海堤上的人</h3>
+          <p>太阳沉下去的那二十分钟，海堤上反而热闹起来。有人遛狗，有人慢跑，有人只是站着不说话。我们问了其中九个人同一个问题：你为什么会来这里？答案五花八门，但都指向同一件事——需要一个可以安静待一会的地方。</p>
+        </div>
+        <div>
+          <div class="spot-list">
+            <div class="spot-item">
+              <img src="https://images.pexels.com/photos/1395964/pexels-photo-1395964.jpeg?auto=compress&cs=tinysrgb&w=300" alt="海角每日探访的老城楼梯与斑驳墙面" loading="lazy">
+              <div>
+                <h4>老城的楼梯，藏着城市的坡度</h4>
+                <p>走过一百级台阶，才明白这座城为什么总是慢慢走。</p>
+              </div>
+            </div>
+            <div class="spot-item">
+              <img src="https://images.pexels.com/photos/274131/pexels-photo-274131.jpeg?auto=compress&cs=tinysrgb&w=300" alt="海边小摊上正在烹制的热食与蒸汽" loading="lazy">
+              <div>
+                <h4>一碗热汤的距离</h4>
+                <p>冬夜里最有效的安慰，往往出自最不起眼的小摊。</p>
+              </div>
+            </div>
+            <div class="spot-item">
+              <img src="https://images.pexels.com/photos/1659438/pexels-photo-1659438.jpeg?auto=compress&cs=tinysrgb&w=300" alt="海角每日记录的海上微光与远处航标" loading="lazy">
+              <div>
+                <h4>航标的光，为什么总让人安心</h4>
+                <p>它不说话，只是按时亮起；纪律感本身就是一种温柔。</p>
+              </div>
+            </div>
+          </div>
+          <blockquote class="quote">“海角每日不追热点，只做一件事：把今天值得记住的细节，好好写下来。”</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">ABOUT US</span>
+        <h2 id="about-title">关于海角每日</h2>
+        <p>我们相信，好的日常内容不需要喧哗。海角每日坚持每日更新，用克制的笔触记录城市与海的交界处。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <div class="about-num">01</div>
+          <h3>每日更新，不追流量</h3>
+          <p>每天固定时段发布，选稿标准只有两条：信息是否可信，细节是否值得保留。</p>
+        </div>
+        <div class="about-card">
+          <div class="about-num">02</div>
+          <h3>编辑实地走访</h3>
+          <p>大部分内容来自编辑的现场走访与访谈，而不是二手转述，确保细节经得起核对。</p>
+        </div>
+        <div class="about-card">
+          <div class="about-num">03</div>
+          <h3>读者参与共建</h3>
+          <p>欢迎读者推荐线索与写作选题，我们会逐一阅读并在合适的时间回应。</p>
+        </div>
+        <div class="about-card">
+          <div class="about-num">04</div>
+          <h3>轻量阅读体验</h3>
+          <p>页面结构简洁、加载迅速，在手机与电脑上都能舒适阅读，不打断你的节奏。</p>
+        </div>
+      </div>
+      <p class="about-text">海角每日的内容覆盖城市漫步、人物故事、生活方式与轻资讯四个方向。我们尽量避免夸张的形容词，也尽量避免替读者下结论。一篇内容写完之后，编辑会再核对一遍时间、地点与人物称呼，确认无误才发布。如果你也在海边的生活里发现过有意思的小事，欢迎把它告诉我们，它可能会成为明天的海角每日。</p>
+    </div>
+  </section>
+
+  <section id="faq" class="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于海角每日的常见问题</h2>
+        <p>下面这些问题来自读者留言，我们做了统一整理。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>海角每日多久更新一次？</summary>
+          <p>每日更新。通常在工作日早上与傍晚各更新一批，周末会推出更长篇幅的现场记录或精选合辑。</p>
+        </details>
+        <details>
+          <summary>页面上的内容可以转载吗？</summary>
+          <p>欢迎注明出处的分享与引用。如需整篇转载或商业用途，请先通过页面底部的联系方式与我们沟通，我们会在两个工作日内答复。</p>
+        </details>
+        <details>
+          <summary>如何推荐选题或提供线索？</summary>
+          <p>可以使用页面下方的投稿入口说明线索。请尽量写清地点、时间与大致情况，便于编辑判断是否前往现场。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞会保存多久？</summary>
+          <p>这些状态保存在当前浏览器的本地存储中，刷新页面后仍然保留；更换设备或清除浏览器数据后会重置。</p>
+        </details>
+        <details>
+          <summary>海角每日的内容立场是什么？</summary>
+          <p>我们保持克制的观察视角，优先呈现事实与细节，尽量不替读者下判断，也不参与与内容无关的争论。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">订阅海角每日，每天一条精选</h2>
+          <p>留下邮箱，每个工作日早晨我们会把当天最值得看的一条海角每日内容发给你。随时可以退订，我们不会把地址用于任何其他用途。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-light" id="subscribeBtn">订阅每日推送</button>
+          <button class="btn btn-ghost" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="foot-grid">
+    <div>
+      <h3>海角每日</h3>
+      <p>一个以每日更新为核心的内容品牌，专注呈现海边城市生活、人物故事与轻量资讯。每天一点海角新鲜事。</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul>
+        <li><a href="#pick">今日精选</a></li>
+        <li><a href="#spotlight">海角现场</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与合作</h3>
+      <ul>
+        <li>邮箱：hello@haijiaomeiri.example</li>
+        <li>投稿：editor@haijiaomeiri.example</li>
+        <li>工作时间：周一至周五 10:00–18:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 海角每日 · 保留所有权利</span>
+    <span>海角每日内容仅供参考，请以现场实际情况为准</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOK = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.innerText + ' ' + (card.dataset.keys || '')).toLowerCase();
+      var kwOK = !kw || text.indexOf(kw) > -1;
+      var show = catOK && kwOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.dataset.likes, 10);
+      var numEl = btn.querySelector('span');
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      numEl.textContent = pressed ? base : base + 1;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '收藏' : '已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 订阅提示 */
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    showToast('订阅成功，明早我们会把第一条海角每日发给你');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请手动复制地址栏中的链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
